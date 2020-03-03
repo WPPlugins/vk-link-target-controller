@@ -3,7 +3,7 @@
 Plugin Name: VK Link Target Controller
 Plugin URI: https://github.com/kurudrive/vk-link-target-controller
 Description: Allow you to link a post title from the recent posts list to another page (internal or external link) rather than link to the actual post page
-Version: 1.3.1
+Version: 1.3.2
 Author: Vektor,Inc.
 Author URI: http://www.vektor-inc.co.jp/
 License: GPL2
@@ -66,7 +66,7 @@ if ( ! class_exists( 'VK_Link_Target_Controller' ) ) {
 		function initialize_front_script() {
 
 			// add script for target blank support
-			$path_to_script = plugins_url() . '/vk-link-target-controller/js/script.js';
+			$path_to_script = plugins_url() . '/vk-link-target-controller/js/script.min.js';
 
 			wp_register_script( 'vk-ltc-js', $path_to_script, array( 'jquery' ), LTC_VERSION, true );
 			wp_enqueue_script( 'vk-ltc-js' );
