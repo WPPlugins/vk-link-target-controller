@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'vektor-inc/vk-link-target-controller',
-        'pretty_version' => '1.10.2',
-        'version' => '1.10.2.0',
-        'reference' => 'c5489cfdf428e53e0a214b36b71e008e71905470',
+        'pretty_version' => '1.10.3',
+        'version' => '1.10.3.0',
+        'reference' => 'a33129aa0423fe2982f1ae273d9a37af39bc5748',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'vektor-inc/vk-link-target-controller' => array(
-            'pretty_version' => '1.10.2',
-            'version' => '1.10.2.0',
-            'reference' => 'c5489cfdf428e53e0a214b36b71e008e71905470',
+            'pretty_version' => '1.10.3',
+            'version' => '1.10.3.0',
+            'reference' => 'a33129aa0423fe2982f1ae273d9a37af39bc5748',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
