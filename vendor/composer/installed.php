@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'vektor-inc/vk-link-target-controller',
-        'pretty_version' => '1.11.0',
-        'version' => '1.11.0.0',
-        'reference' => '732af41777ba4bec1fc2c20cd92744991210c2d0',
+        'pretty_version' => '1.11.1',
+        'version' => '1.11.1.0',
+        'reference' => '3f9ebf40a00b792c89a76227ddc8bf086a641fe2',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'vektor-inc/vk-admin' => array(
-            'pretty_version' => '0.8.1',
-            'version' => '0.8.1.0',
-            'reference' => '8c0e1c6a19520a0565192eb79fbda3217e1f54bd',
+            'pretty_version' => '0.8.3',
+            'version' => '0.8.3.0',
+            'reference' => '1f3016569fec08456ff261921794a7c521ccf766',
             'type' => 'library',
             'install_path' => __DIR__ . '/../vektor-inc/vk-admin',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'vektor-inc/vk-link-target-controller' => array(
-            'pretty_version' => '1.11.0',
-            'version' => '1.11.0.0',
-            'reference' => '732af41777ba4bec1fc2c20cd92744991210c2d0',
+            'pretty_version' => '1.11.1',
+            'version' => '1.11.1.0',
+            'reference' => '3f9ebf40a00b792c89a76227ddc8bf086a641fe2',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

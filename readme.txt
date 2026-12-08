@@ -3,8 +3,8 @@ Contributors: vektor-inc,kurudrive,dswebstudio,bizvektor,nc30,catherine8007,rick
 Donate link:
 Tags: redirection,link,recent posts,list,page,post
 Requires at least: 5.3
-Tested up to: 7.1
-Stable tag: 1.11.0
+Tested up to: 7.2
+Stable tag: 1.11.1
 License: GPL2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -124,6 +124,10 @@ Warning: The link target URLs and open-in-a-new-window settings for posts on thi
 4. A relative url that refer to a page of your website: **note slash "/" at the beginning**.
 
 == Changelog ==
+
+= 1.11.1 =
+* [ Security Fix ] Updated vektor-inc/vk-admin from 0.8.1 to 0.8.3 so that the logo, menu, news lists and banners on the settings page and dashboard are sanitized before output.
+* [ Other ] Updated "Tested up to" to WordPress 7.2.
 
 = 1.11.0 =
 * [ Spec Change ] Plugin deletion now keeps data by default; an optional setting allows permanent data deletion per site.
